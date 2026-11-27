@@ -1,8 +1,8 @@
 # PROGRESS
-STATE: BIBLE | Last done: READ (notes/book_01..11.md) | Commit: see git log
-NEXT ACTION: Write bible.md (part map with targets), tools/style_profile.py, tools/lint.py
+STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
+NEXT ACTION: Draft chapters/01-01.md (MORGARATH / The Mountains of Rain and Night), ~5,060 words
 ## Totals
-Words written 0 / target TBD (set in BIBLE) | Parts complete 0 / 10
+Words written 0 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 ## Continuity ledger
@@ -15,4 +15,6 @@ Words written 0 / target TBD (set in BIBLE) | Parts complete 0 / 10
 2026-11-27 | Book 11 split via PDF bookmarks | most reliable
 2026-11-27 | Source totals ~1.04M words, far above the brief's 500–600k assumption | Part targets set in BIBLE within the 70–95% band
 2026-11-27 | READ done as per-chapter skims (tools/skim.py) + prior knowledge; full source chapters are read at WRITE time per scene | efficiency principle; every source chapter still gets read in full when its scenes are drafted
+2026-11-27 | Part targets 75% of source; 11 Parts (P11 = Lost Stories coda) ; 151 chapters | source far larger than brief assumed; final LS stories too small to fold into P10 without bloating it
+2026-11-27 | Title: The Silver Oakleaf | central motif: the oakleaf replaces the name Will never had
 ## Fix later
