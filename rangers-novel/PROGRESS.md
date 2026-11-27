@@ -1,8 +1,8 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/02-02.md (WILL / The Treaty Ride; src B2 1–3), aim 5,200 words
+NEXT ACTION: Draft chapters/02-03.md (HORACE / MacNeil; src B2 4–5, 7). NOTE drafts run ~25% shorter than planned: plan 6–7 scenes per chapter
 ## Totals
-Words written 64,101 / 761,100 | Parts complete 1 / 11
+Words written 68,617 / 761,100 | Parts complete 1 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@ Words written 64,101 / 761,100 | Parts complete 1 / 11
 | 01-11 | Halt | Gorlan | B1 27, 30 | final | 4760 / 5058 |
 | 01-12 | Will | The Fire Arrow | B1 28–32, Epi | final | 5440 / 5058 |
 | 02-01 | Halt | Four Wargals | B2 Pro | final | 4860 / 4909 |
+| 02-02 | Will | The Treaty Ride | B2 1–3 | final | 4516 / 4909 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (blue wool, Steden; Lorriac = King's cavalry commander); a third cloth held back (Halt? — reveal in P1 ch10/11).
@@ -38,6 +39,7 @@ Words written 64,101 / 761,100 | Parts complete 1 / 11
 - Gorlan ruins: slighted after Hackham; north wall ~3 m stands. Halt deduced the Kalkara's third target is HIMSELF (scent from patches of his old Hibernian green cloak via a Wensley tailor's journeyman). Halt: bonfire of oiled deadfall 40 m in front of the north wall; shot first Kalkara 10 times (down, not dead); second smashed his bow, he lost saxe, gaze nearly took him (broken by memory of the baby), thigh clawed hip to knee; hid under fallen slabs; has only throwing knife. Abelard sent to the trees. Halt thinks of Pauline (long unspoken love) and of Daniel's farm, the grave he marked (three words), carrying baby Will 3 days; lied to Will once ('I wasn't aware'). Battlehorses arrived; first Kalkara pushed into fire (red flash).
 - END P1 (late spring Y18): Halt's leg sewn (hip–knee), Arald's back clawed (6 furrows), both recovering. Both Kalkara dead (one lanced into fire, one burned by Will's pitch arrow; Halt's throwing knife took its eye). Gilan rode back to Meric. Army mustering. Pauline nursed Halt secretly (Will saw her leave at dawn; told no one). Will & Alyss held hands at Wensley inn (no kiss). Will refused Battleschool (boar's-head shield & sword offered). Bronze oakleaf given. Halt admitted knowing Will's father: DANIEL, a sergeant spearman, ex-farmer; promised full story later. Horace & Will friends. Will turned 18 (late spring).
 - P2 opens ~3 months after Gorlan (summer Y18). Halt's thigh healed, stiff. Four Wargals chased deserter Dirk Reacher (ex-Hogarth sergeant, murderer) — killed; Will missed twice, Tug reared at the Wargal. Plan found: Morgarath's main army via Three Step Pass onto the Plains of Uthal (true-seeming decoy). Watcher's lie-up; mule shod by Corran (Wensley smith, Gallic-trained, last nail mark) — Teague; Morgarath's raw silver coin (stamped mark) kept by Halt. Halt warned Arald: look west. Battleschool & Rodney already marched for Uthal. Pauline: brief stair scene with Halt.
+- Celtic embassy: Gilan, Will, Horace (triad custom). Council (Lord Anthony, Sir Gerard of Mallow) dismissed Halt's warning; Duncan plans to withdraw Pass garrison and let Morgarath onto Uthal before the new moon; Skandians (500) via fens in the plan. Halt gave Will a nightly drill (20 held draws, no loose) to cure snatching. Alyss leaving as Courier to Cobram Keep (Montague's withheld levy) with Halt as escort; farewell on the bridge (unspoken). Gilan trained with MacNeil of Bannock.
 - Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
