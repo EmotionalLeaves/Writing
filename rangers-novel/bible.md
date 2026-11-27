@@ -250,7 +250,7 @@ Dramatic question: will the boy nobody chose find a place, and will Morgarath's 
 | Tennyson | Y-30 | | sonorous, oily | | |
 | Jenny, George | Y0 | | | | |
 
-Minor characters (added as written): Teague (smuggler, P1), Harl (Redmont kitchen porter, Morgarath's informant, P1), Oswald (the old King, Duncan's father), Dobbs (sergeant of the Baron's tower door, Hackham veteran), Herbert (king who founded the Corps 150 years ago), Cordom (Northolt's fief, west).
+Minor characters (added as written): Teague (smuggler, P1), Harl (Redmont kitchen porter, Morgarath's informant, P1), Oswald (the old King, Duncan's father), Dobbs (sergeant of the Baron's tower door, Hackham veteran), Herbert (king who founded the Corps 150 years ago), Cordom (Northolt's fief, west), Garth and Peder (Horace's classmates), Paul (senior cadet), Morton (assistant drillmaster), Ellen (Horace's mother).
 
 Ages by Part (Will's year group): P1 17–18 · P2 18 · P3–P4 18–19 · P5 22 · P6–P7 22–23 · P8–P9 24 · P10 25–26 · P11 26–27.
 
@@ -295,7 +295,7 @@ Changes from source: wards 17 at the Choosing (source 15); Hackham was 17 years 
 | The old families' resentment | P1 ch6 (Pauline's lesson) | P11 ch4 assassin's paymaster |
 
 ## 7. Additions (invented; ≤ ¼ of any Part)
-- P1: Morgarath's exile court and his informant (a Redmont kitchen porter, Harl, paid in silver). Pauline's lesson to Alyss on the barons' resentment of commoner knights. Rodney's tolerance of hazing as a policy ("the Battleschool breaks what it can't use").
+- P1: Morgarath's exile court and his informant (a Redmont kitchen porter, Harl, paid in silver). Pauline's lesson to Alyss on the barons' resentment of commoner knights. Rodney's tolerance of hazing as a policy ("the Battleschool breaks what it can't use"). Alda's father is the Baron's steward (why nobody stops him).
 - P2: Cassandra's Celtic visit (a royal marriage feeler with Swyddned's son) and her escort's massacre.
 - P3: Will's interior in the yard (warmweed); Gilan's grief.
 - P5: Pauline POV and the wedding night; Toshak's faction.
