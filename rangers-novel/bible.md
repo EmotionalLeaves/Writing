@@ -250,6 +250,8 @@ Dramatic question: will the boy nobody chose find a place, and will Morgarath's 
 | Tennyson | Y-30 | | sonorous, oily | | |
 | Jenny, George | Y0 | | | | |
 
+Minor characters (added as written): Teague (smuggler, P1), Harl (Redmont kitchen porter, Morgarath's informant, P1), Oswald (the old King, Duncan's father).
+
 Ages by Part (Will's year group): P1 17–18 · P2 18 · P3–P4 18–19 · P5 22 · P6–P7 22–23 · P8–P9 24 · P10 25–26 · P11 26–27.
 
 Changes from source: wards 17 at the Choosing (source 15); Hackham was 17 years before (source 15); the apprenticeship still runs five years, so Will graduates at 22.

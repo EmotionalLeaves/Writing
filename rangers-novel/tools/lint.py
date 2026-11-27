@@ -80,8 +80,8 @@ def main(path, quiet=False):
         if hits:
             out.append(f"{lab}: {len(hits)} e.g. {hits[:3]}")
     dashes = text.count("—") + text.count(" -- ")
-    per = pr["words"] / max(1, dashes)
-    out.append(f"EMDASH {dashes} (1 per {per:.0f} words)" + ("  !! dense" if per < 250 else ""))
+    per = pr["words"] / dashes if dashes else float(pr["words"])
+    out.append(f"EMDASH {dashes} (1 per {per:.0f} words)" + ("  !! dense" if dashes and per < 250 else ""))
     # triads: "X, Y and Z" adjective/clause groups
     triads = re.findall(r"\b\w+, \w+,? and \w+\b", narr)
     if len(triads) > pr["words"] / 700:

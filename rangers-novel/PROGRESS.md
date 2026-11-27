@@ -1,12 +1,19 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-01.md (MORGARATH / The Mountains of Rain and Night), ~5,060 words
+NEXT ACTION: Draft chapters/01-02.md (WILL / The Choosing; src B1 ch1–4), ~5,060 words
 ## Totals
-Words written 0 / 761,100 | Parts complete 0 / 11
+Words written 4,553 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
+|---|---|---|---|---|---|
+| 01-01 | Morgarath | The Mountains of Rain and Night | B1 Pro | final | 4553 / 5058 |
 ## Continuity ledger
-(starts at WRITE)
+- Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
+- Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
+- Morgarath's agents: Teague (smuggler), Harl (Redmont kitchen porter, nephew is a ward hoping for the stables).
+- Skandian letter sent (contract for 200 men, one summer) → P2.
+- A grey-cloaked Ranger inspected Teague's mule's shoes on Hackham Heath (Rangers active).
+- Ages: Will & wards 17. Morgarath 55.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
 2026-11-27 | originals/ and source/ are git-ignored, kept local only | repo is public; full book text must not be published. Re-upload originals to resume in a fresh workspace
