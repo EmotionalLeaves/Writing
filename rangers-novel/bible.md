@@ -250,7 +250,7 @@ Dramatic question: will the boy nobody chose find a place, and will Morgarath's 
 | Tennyson | Y-30 | | sonorous, oily | | |
 | Jenny, George | Y0 | | | | |
 
-Minor characters (added as written): Teague (smuggler, P1), Harl (Redmont kitchen porter, Morgarath's informant, P1), Oswald (the old King, Duncan's father).
+Minor characters (added as written): Teague (smuggler, P1), Harl (Redmont kitchen porter, Morgarath's informant, P1), Oswald (the old King, Duncan's father), Dobbs (sergeant of the Baron's tower door, Hackham veteran), Herbert (king who founded the Corps 150 years ago), Cordom (Northolt's fief, west).
 
 Ages by Part (Will's year group): P1 17–18 · P2 18 · P3–P4 18–19 · P5 22 · P6–P7 22–23 · P8–P9 24 · P10 25–26 · P11 26–27.
 

@@ -1,13 +1,14 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-03.md (WILL / The Tower; src B1 ch5–8), ~5,060 words
+NEXT ACTION: Draft chapters/01-04.md (HORACE / Battleschool; src B1 ch9, 11, 13), ~5,060 words
 ## Totals
-Words written 9,195 / 761,100 | Parts complete 0 / 11
+Words written 14,684 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
 | 01-01 | Morgarath | The Mountains of Rain and Night | B1 Pro | final | 4553 / 5058 |
 | 01-02 | Will | The Choosing | B1 1–4 | final | 4642 / 5058 |
+| 01-03 | Will | The Tower | B1 5–8 | final | 5489 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
@@ -15,6 +16,9 @@ Words written 9,195 / 761,100 | Parts complete 0 / 11
 - Skandian letter sent (contract for 200 men, one summer) → P2.
 - A grey-cloaked Ranger inspected Teague's mule's shoes on Hackham Heath (Rangers active).
 - Ages: Will & wards 17. Morgarath 55.
+- Northolt dead ("bear", Cordom fief, by river, dogs killed) — reported to Halt on Will's first day. Halt suspicious.
+- Will lives at Halt's cottage; Halt paused when Will mentioned his father, said "I wasn't aware of that" (Will noticed).
+- Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
 2026-11-27 | originals/ and source/ are git-ignored, kept local only | repo is public; full book text must not be published. Re-upload originals to resume in a fresh workspace
