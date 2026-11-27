@@ -1,8 +1,8 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-12.md (WILL / The Fire Arrow; src B1 28–32, Epi), aim 5,500 words; then Part 1 end check
+NEXT ACTION: Write tools/build_pdf.py and test-build Part 1 (do not send); then draft chapters/02-01.md (HALT / Four Wargals; src B2 Pro)
 ## Totals
-Words written 53,773 / 761,100 | Parts complete 0 / 11
+Words written 59,241 / 761,100 | Parts complete 1 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Words written 53,773 / 761,100 | Parts complete 0 / 11
 | 01-09 | Crowley | The Hibernian | LS Hib 1–5 | final | 5860 / 5058 |
 | 01-10 | Will | The Gathering | B1 23–26 | final | 4988 / 5058 |
 | 01-11 | Halt | Gorlan | B1 27, 30 | final | 4760 / 5058 |
+| 01-12 | Will | The Fire Arrow | B1 28–32, Epi | final | 5440 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (blue wool, Steden; Lorriac = King's cavalry commander); a third cloth held back (Halt? — reveal in P1 ch10/11).
@@ -34,6 +35,7 @@ Words written 53,773 / 761,100 | Parts complete 0 / 11
 - Hibernian (Y-26): Crowley 24, Halt ~20; Pritchard trained both; Halt met Morgarath at Gorlan, gave alias Arratay; Halt slipped out at night (Morgarath's offer — Crowley doesn't know); Crowley & Halt went to find exiled Prince Duncan on NE coast to re-form Corps.
 - Spring Y18: Alda/Bryn/Jerome expelled from the fief (Rodney), steward & Mallow silenced by Arald. Gathering: Merron (Ranger, ~30); Gilan (Ranger of Meric, son of Sir David of Caraway). Wargal breakout at Three Step Pass (50) as feint. Lorriac of Steden found dead by mares' paddock, no mark. Kalkara lore: once three, one killed 8 years ago by three Hackham knights (one survived crippled); love silver; grease-matted fur; gaze; fear fire. Halt, Gilan, Will hunting them; Solitary Plain, Stone Flutes, a Plainsman fled; Kalkara cries heard heading north. Gilan's horse Blaze.
 - Gorlan ruins: slighted after Hackham; north wall ~3 m stands. Halt deduced the Kalkara's third target is HIMSELF (scent from patches of his old Hibernian green cloak via a Wensley tailor's journeyman). Halt: bonfire of oiled deadfall 40 m in front of the north wall; shot first Kalkara 10 times (down, not dead); second smashed his bow, he lost saxe, gaze nearly took him (broken by memory of the baby), thigh clawed hip to knee; hid under fallen slabs; has only throwing knife. Abelard sent to the trees. Halt thinks of Pauline (long unspoken love) and of Daniel's farm, the grave he marked (three words), carrying baby Will 3 days; lied to Will once ('I wasn't aware'). Battlehorses arrived; first Kalkara pushed into fire (red flash).
+- END P1 (late spring Y18): Halt's leg sewn (hip–knee), Arald's back clawed (6 furrows), both recovering. Both Kalkara dead (one lanced into fire, one burned by Will's pitch arrow; Halt's throwing knife took its eye). Gilan rode back to Meric. Army mustering. Pauline nursed Halt secretly (Will saw her leave at dawn; told no one). Will & Alyss held hands at Wensley inn (no kiss). Will refused Battleschool (boar's-head shield & sword offered). Bronze oakleaf given. Halt admitted knowing Will's father: DANIEL, a sergeant spearman, ex-farmer; promised full story later. Horace & Will friends. Will turned 18 (late spring).
 - Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
@@ -45,4 +47,6 @@ Words written 53,773 / 761,100 | Parts complete 0 / 11
 2026-11-27 | READ done as per-chapter skims (tools/skim.py) + prior knowledge; full source chapters are read at WRITE time per scene | efficiency principle; every source chapter still gets read in full when its scenes are drafted
 2026-11-27 | Part targets 75% of source; 11 Parts (P11 = Lost Stories coda) ; 151 chapters | source far larger than brief assumed; final LS stories too small to fold into P10 without bloating it
 2026-11-27 | Title: The Silver Oakleaf | central motif: the oakleaf replaces the name Will never had
+2026-11-27 | Will's father: partial reveal at P1 end (Halt knew him; Daniel, a sergeant, bravest man; promises the full story later); full story (saved Halt, the farm, the mother) deferred to P9 ch15 | brief asks to keep parentage mystery alive; core book-1 event still happens
+2026-11-27 | Part 1 complete: 59,241 words = 73.2% of source (B1+Hibernian) | within 70–95%
 ## Fix later
