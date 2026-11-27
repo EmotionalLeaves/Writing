@@ -115,6 +115,18 @@ def main(path, quiet=False):
     unk = collections.Counter(c for c in caps if c not in kn)
     if unk:
         out.append(f"NAMES not in bible/notes: {dict(unk.most_common(25))}")
+    # originality gates (source text is local-only; skipped if absent)
+    if glob.glob("source/book_*.txt"):
+        import subprocess
+        here = os.path.dirname(os.path.abspath(__file__))
+        ov = subprocess.run([sys.executable, "-I", os.path.join(here, "overlap.py"), "7", path], capture_output=True, text=True).stdout
+        runs = [l.strip() for l in ov.splitlines() if l.startswith("    ")]
+        if runs:
+            out.append(f"!! SOURCE-OVERLAP runs>=7 words: {len(runs)} e.g. {runs[:6]}")
+        ds = subprocess.run([sys.executable, "-I", os.path.join(here, "dialogue_sim.py"), "0.65", path], capture_output=True, text=True).stdout
+        dl = [l.strip() for l in ds.splitlines() if l.startswith("   ") and "|" in l]
+        if dl:
+            out.append(f"!! SOURCE-DIALOGUE paraphrase >=0.65: {len(dl)} e.g. {dl[:4]}")
     print(f"== {os.path.basename(path)}")
     print("\n".join(out))
 
