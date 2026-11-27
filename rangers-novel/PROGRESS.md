@@ -1,8 +1,8 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-06.md (ALYSS / Harvest Day; src B1 ch15–16), ~5,300 words (Part 1 running short)
+NEXT ACTION: Draft chapters/01-07.md (WILL / The Boar; src B1 ch17–20), aim 5,500 words (Part 1 avg must stay ≥4,720)
 ## Totals
-Words written 24,180 / 761,100 | Parts complete 0 / 11
+Words written 28,695 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ Words written 24,180 / 761,100 | Parts complete 0 / 11
 | 01-03 | Will | The Tower | B1 5–8 | final | 5489 / 5058 |
 | 01-04 | Horace | Battleschool | B1 9, 11, 13 | final | 4546 / 5058 |
 | 01-05 | Will | A Lot of Practice | B1 10, 12, 14 | final | 4950 / 5058 |
+| 01-06 | Alyss | Harvest Day | B1 15–16 | final | 4515 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
@@ -22,6 +23,7 @@ Words written 24,180 / 761,100 | Parts complete 0 / 11
 - Will lives at Halt's cottage; Halt paused when Will mentioned his father, said "I wasn't aware of that" (Will noticed).
 - Battleschool: hazers Alda (father = Baron's steward), Bryn, Jerome; classmates Garth (mother's scent bottle broken), Peder (carter's son, carved horse, uncle a sergeant: "it breaks what it can't use"); Harald dismissed day 3. Horace's mother Ellen kept bees; flood at Tarbus Bend when he was six. Rodney watched the moat hazing from his window and drew the curtain.
 - Will: recurve bow (Temujai design), bracer, double scabbard (throwing knife + saxe); first deer in month 4 (was sick); Tug password "Do you mind?"; Abelard's "permettez-moi". Halt promised a longbow in a year or two. Halt fought with and against the Temujai.
+- Harvest Day (3 months in): Arald told Will Halt led the cavalry at Hackham ("don't tell Halt"); Alyss overheard. Halt spoke to Alyss at the archery butts ("watch the feet"). Will–Horace fight; Rodney broke it up and saw stud-bruises on Horace's neck, walked away. Alyss told Will; Will knows Horace is being hazed and Rodney knows. Pauline: Bryn's uncle holds Mallow (Sir Gerard of Mallow wants Rodney's seat); warned Alyss about loving a Ranger.
 - Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
