@@ -1,8 +1,8 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-09.md (CROWLEY / The Hibernian; src LS Hibernian 1–5), aim 5,200 words
+NEXT ACTION: Draft chapters/01-10.md (WILL / The Gathering; src B1 ch23–26), aim 5,200 words
 ## Totals
-Words written 38,165 / 761,100 | Parts complete 0 / 11
+Words written 44,025 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Words written 38,165 / 761,100 | Parts complete 0 / 11
 | 01-06 | Alyss | Harvest Day | B1 15–16 | final | 4515 / 5058 |
 | 01-07 | Will | The Boar | B1 17–20 | final | 4690 / 5058 |
 | 01-08 | Horace | Three Against One | B1 21–22 | final | 4780 / 5058 |
+| 01-09 | Crowley | The Hibernian | LS Hib 1–5 | final | 5860 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
@@ -28,6 +29,7 @@ Words written 38,165 / 761,100 | Parts complete 0 / 11
 - Harvest Day (3 months in): Arald told Will Halt led the cavalry at Hackham ("don't tell Halt"); Alyss overheard. Halt spoke to Alyss at the archery butts ("watch the feet"). Will–Horace fight; Rodney broke it up and saw stud-bruises on Horace's neck, walked away. Alyss told Will; Will knows Horace is being hazed and Rodney knows. Pauline: Bryn's uncle holds Mallow (Sir Gerard of Mallow wants Rodney's seat); warned Alyss about loving a Ranger.
 - Winter (Midwinter week): boar hunt. Sir Edric of Mallow (Gerard's nephew) killed first boar; Horace set spear vs second boar, slipped on ice; Will drew it off, Tug kicked it, Halt's longbow killed it. Arald praised Will and Horace publicly. Will saw strap-weals on Horace's back; Rodney looked away; Will made himself a promise to help.
 - After hunt: Horace thanked Will in the Ward stable, promised friendship ("If you ever need a friend"); lied about his back. Rodney put Horace under review (bad classwork). The three beat Horace in a sack behind the armoury, then attacked Will in the meadow; Horace came with a drill sword; Halt shot both canes, humbled Alda (stamped arch, elbow to nose, saxe under chin); Horace beat Bryn (paddled), Jerome (kicked), Alda (punched out). Halt: "my friends call me Halt." Halt confronted Rodney in his room: "You knew." "I knew." (Horace overheard.)
+- Hibernian (Y-26): Crowley 24, Halt ~20; Pritchard trained both; Halt met Morgarath at Gorlan, gave alias Arratay; Halt slipped out at night (Morgarath's offer — Crowley doesn't know); Crowley & Halt went to find exiled Prince Duncan on NE coast to re-form Corps.
 - Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
