@@ -1,8 +1,8 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-05.md (WILL / A Lot of Practice; src B1 ch10, 12, 14), ~5,300 words (Part 1 running short: aim 5,300+)
+NEXT ACTION: Draft chapters/01-06.md (ALYSS / Harvest Day; src B1 ch15–16), ~5,300 words (Part 1 running short)
 ## Totals
-Words written 19,230 / 761,100 | Parts complete 0 / 11
+Words written 24,180 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Words written 19,230 / 761,100 | Parts complete 0 / 11
 | 01-02 | Will | The Choosing | B1 1–4 | final | 4642 / 5058 |
 | 01-03 | Will | The Tower | B1 5–8 | final | 5489 / 5058 |
 | 01-04 | Horace | Battleschool | B1 9, 11, 13 | final | 4546 / 5058 |
+| 01-05 | Will | A Lot of Practice | B1 10, 12, 14 | final | 4950 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
@@ -20,6 +21,7 @@ Words written 19,230 / 761,100 | Parts complete 0 / 11
 - Northolt dead ("bear", Cordom fief, by river, dogs killed) — reported to Halt on Will's first day. Halt suspicious.
 - Will lives at Halt's cottage; Halt paused when Will mentioned his father, said "I wasn't aware of that" (Will noticed).
 - Battleschool: hazers Alda (father = Baron's steward), Bryn, Jerome; classmates Garth (mother's scent bottle broken), Peder (carter's son, carved horse, uncle a sergeant: "it breaks what it can't use"); Harald dismissed day 3. Horace's mother Ellen kept bees; flood at Tarbus Bend when he was six. Rodney watched the moat hazing from his window and drew the curtain.
+- Will: recurve bow (Temujai design), bracer, double scabbard (throwing knife + saxe); first deer in month 4 (was sick); Tug password "Do you mind?"; Abelard's "permettez-moi". Halt promised a longbow in a year or two. Halt fought with and against the Temujai.
 - Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
