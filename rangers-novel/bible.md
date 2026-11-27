@@ -29,7 +29,7 @@ Title reason: the oakleaf is the Corps' only heraldry, given in place of a coat 
 
 ## 2. Part map
 
-ORIGINAL-NOVEL RULE (2026-11-27, supersedes the 75%-of-source targets): this is an original adult novel on the series' backbone, not a scene-by-scene retelling. Keep characters, world and major turning points; invent the staging, scenes, order and all dialogue. Source-chapter references below ('Src …') are background only: a chapter must NOT follow the beat sequence of any source scene. Length is independent of source: ~4,800 words a chapter, chapter counts as listed. Lost Stories frame (1896 archaeologists) cut.
+Targets = 75% of source words (inside the 70–95% band; source total ~1.04M, so 80% would be ~830k, far beyond the brief's 500–600k expectation; 75% keeps fidelity and is logged). Chapters = target ÷ 5,000, rounded. Lost Stories frame (1896 archaeologists) cut.
 
 | Part | Title | Sources | Source words | Target | Ch |
 |---|---|---|---|---|---|
@@ -50,9 +50,9 @@ Chapter word target = Part target ÷ chapters (P1 ≈ 5,060). Heading: `POV` / *
 
 ### Part One — The Paper on the Desk
 Dramatic question: will the boy nobody chose find a place, and will Morgarath's assassins reach the men who beat him?
-§2.5 turning points (backbone only; staging is ours): the Choosing; Halt's paper; apprenticeship (bow, knives, Tug); Horace's bullying and its end; Harvest Day; boar hunt; Gathering; Lorriac's death; Kalkara hunt; Halt wounded; fire arrow; Will refuses Battleschool; oakleaf.
+§2.5 events: the Choosing; Halt's paper; tower climb; apprenticeship (bow, knives, Tug); Horace's bullying and its end; Harvest Day; boar hunt; Gathering; Lorriac's death; Kalkara hunt; Halt wounded; fire arrow; Will refuses Battleschool; oakleaf.
 1. MORGARATH / *The Mountains of Rain and Night* — Pro + invented: the exile's court; the Wargals' chant; the Kalkara den; letters to a Skandian jarl (plants P2), a spy inside Redmont (plants a ward-servant informant); his inner logic: legitimacy stolen by a boy king. Hook: he loosens the chains. Src: Pro. 5,060
-2. WILL / *The Choosing* — (restaged) the trough with Horace; Mistress Cotter and the basket note; the Choosing in the Great Hall; Halt from the gallery; Alyss at the walnut tree; Will goes to ask the Ranger himself.
+2. WILL / *The Choosing* — dinner, "No-Name", fig tree and owl, the Choosing, rejections, the folded paper. Hook: Halt's eyes on him. Src 1–4. 5,060
 3. WILL / *The Tower* — the climb, caught in the dark office, Arald, the paper read; first days at the cottage; Halt's honesty test. Hook: Halt reading a report: Northolt is dead. Src 5–8. 5,060
 4. HORACE / *Battleschool* — exhaustion, the second-years (Alda, Bryn, Jerome), Rodney and Karel's view of him through his eyes, Horace's pride and loneliness; he hates Will's luck. Hook: midnight punishment in the moat. Src 9, 11, 13. 5,060
 5. WILL / *A Lot of Practice* — weapons, the double scabbard, the bow; Old Bob and Tug's password; the race against Abelard; Halt's reasons kept from him. Hook: Will realises he wants Halt's good opinion. Src 10, 12, 14. 5,060
@@ -277,7 +277,7 @@ Changes from source: wards 17 at the Choosing (source 15); Hackham was 17 years 
 ## 6. Threads
 | Thread | Planted | Paid off |
 |---|---|---|
-| Will's father ("did more than was asked of him") | P1 ch2 note; P1 ch11 Halt's oblique memory of a grave | P9 ch15 Daniel and the brave mother |
+| Will's father ("died a hero") | P1 ch2 note; P1 ch11 Halt's oblique memory of a grave | P9 ch15 Daniel and the brave mother |
 | Halt's Hibernian burr / royal blood | P1 ch2 voice; P1 ch9 Hibernian | P8 ch11 Ferris |
 | Morgarath's informant in Redmont | P1 ch1 | P2 ch1 (the watcher) |
 | Morgarath's Skandian letters | P1 ch1 | P2 ch8 Erak at the tunnel |
@@ -305,6 +305,14 @@ Changes from source: wards 17 at the Choosing (source 15); Hackham was 17 years 
 - P11: the assassin's paymaster is a baron of the old families.
 
 ## 8. Style
+
+**Rules against drifting (permanent):**
+1. The task, the plot, the structure, and the definition of DONE are fixed. Success may not be redefined.
+2. Before every 5th chapter, reread §0, §2.5 and §2.10 of the mission brief and the course-correction message.
+3. A thought that the project itself should change goes in one line under "Fix later" in PROGRESS.md; keep writing the adaptation; never act on it.
+4. Never substitute a different project. A specific limit goes in one line at the top of PROGRESS.md; do the nearest in-brief version (transform more heavily) and continue.
+5. Drafting method: write each scene from notes/ and the plan; open source only to check facts, never with the source page in view while composing. Re-dramatize, don't translate.
+
 **POV rules:** close third, past tense, one POV per chapter; nothing the POV can't perceive or know; misjudgements allowed and encouraged.
 **Voice notes:**
 - WILL: quick sentences, sharp physical noticing, humour as armour, sudden stillness when afraid; craft vocabulary (draw weight, cast, sign).
