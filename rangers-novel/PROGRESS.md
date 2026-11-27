@@ -1,12 +1,13 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-02.md (WILL / The Choosing; src B1 ch1–4), ~5,060 words
+NEXT ACTION: Draft chapters/01-03.md (WILL / The Tower; src B1 ch5–8), ~5,060 words
 ## Totals
-Words written 4,553 / 761,100 | Parts complete 0 / 11
+Words written 9,195 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
 | 01-01 | Morgarath | The Mountains of Rain and Night | B1 Pro | final | 4553 / 5058 |
+| 01-02 | Will | The Choosing | B1 1–4 | final | 4642 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
 - Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
