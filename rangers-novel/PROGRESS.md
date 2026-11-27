@@ -1,8 +1,8 @@
 # PROGRESS
 STATE: WRITE | Last done: BIBLE (bible.md, lint.py, style_profile.py) | Commit: see git log
-NEXT ACTION: Draft chapters/01-10.md (WILL / The Gathering; src B1 ch23–26), aim 5,200 words
+NEXT ACTION: Draft chapters/01-11.md (HALT / Gorlan; src B1 ch27 + ch30 first half; Halt POV), aim 5,200 words
 ## Totals
-Words written 44,025 / 761,100 | Parts complete 0 / 11
+Words written 49,013 / 761,100 | Parts complete 0 / 11
 ## Chapters
 | PP-CC | POV | Subtitle | Source chapters | Status | Words / target |
 |---|---|---|---|---|---|
@@ -15,9 +15,10 @@ Words written 44,025 / 761,100 | Parts complete 0 / 11
 | 01-07 | Will | The Boar | B1 17–20 | final | 4690 / 5058 |
 | 01-08 | Horace | Three Against One | B1 21–22 | final | 4780 / 5058 |
 | 01-09 | Crowley | The Hibernian | LS Hib 1–5 | final | 5860 / 5058 |
+| 01-10 | Will | The Gathering | B1 23–26 | final | 4988 / 5058 |
 ## Continuity ledger
 - Date: P1 opens late summer Y17 (Kalkara released ~6 weeks before the Choosing at harvest).
-- Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (green wool); a third cloth held back (Halt? — reveal in P1 ch10/11).
+- Kalkara: two, loosed from Morgarath's castle; scents: Northolt (glove lining), Lorriac (blue wool, Steden; Lorriac = King's cavalry commander); a third cloth held back (Halt? — reveal in P1 ch10/11).
 - Morgarath's agents: Teague (smuggler), Harl (Redmont kitchen porter, nephew is a ward hoping for the stables).
 - Skandian letter sent (contract for 200 men, one summer) → P2.
 - A grey-cloaked Ranger inspected Teague's mule's shoes on Hackham Heath (Rangers active).
@@ -30,6 +31,7 @@ Words written 44,025 / 761,100 | Parts complete 0 / 11
 - Winter (Midwinter week): boar hunt. Sir Edric of Mallow (Gerard's nephew) killed first boar; Horace set spear vs second boar, slipped on ice; Will drew it off, Tug kicked it, Halt's longbow killed it. Arald praised Will and Horace publicly. Will saw strap-weals on Horace's back; Rodney looked away; Will made himself a promise to help.
 - After hunt: Horace thanked Will in the Ward stable, promised friendship ("If you ever need a friend"); lied about his back. Rodney put Horace under review (bad classwork). The three beat Horace in a sack behind the armoury, then attacked Will in the meadow; Horace came with a drill sword; Halt shot both canes, humbled Alda (stamped arch, elbow to nose, saxe under chin); Horace beat Bryn (paddled), Jerome (kicked), Alda (punched out). Halt: "my friends call me Halt." Halt confronted Rodney in his room: "You knew." "I knew." (Horace overheard.)
 - Hibernian (Y-26): Crowley 24, Halt ~20; Pritchard trained both; Halt met Morgarath at Gorlan, gave alias Arratay; Halt slipped out at night (Morgarath's offer — Crowley doesn't know); Crowley & Halt went to find exiled Prince Duncan on NE coast to re-form Corps.
+- Spring Y18: Alda/Bryn/Jerome expelled from the fief (Rodney), steward & Mallow silenced by Arald. Gathering: Merron (Ranger, ~30); Gilan (Ranger of Meric, son of Sir David of Caraway). Wargal breakout at Three Step Pass (50) as feint. Lorriac of Steden found dead by mares' paddock, no mark. Kalkara lore: once three, one killed 8 years ago by three Hackham knights (one survived crippled); love silver; grease-matted fur; gaze; fear fire. Halt, Gilan, Will hunting them; Solitary Plain, Stone Flutes, a Plainsman fled; Kalkara cries heard heading north. Gilan's horse Blaze.
 - Note on the desk read: "The boy Will has the makings of a Ranger. I will take him as my apprentice. H." Halt saw Will steal Chubb's honey cakes two years ago.
 ## Decisions
 2026-11-27 | Repo = EmotionalLeaves/writing (user's choice), project in rangers-novel/ | rangers-novel repo not reachable; user supplied Writing repo
