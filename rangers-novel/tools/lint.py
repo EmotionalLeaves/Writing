@@ -5,9 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from style_profile import profile, strip_md, QUOTE_RE
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# Part targets (words) and chapter counts, from bible §2
-PARTS = {1: (60700, 12), 2: (54000, 11), 3: (67300, 13), 4: (60900, 12), 5: (84000, 17), 6: (59700, 12),
-         7: (59700, 12), 8: (77200, 15), 9: (106000, 21), 10: (101400, 20), 11: (30200, 6)}
+# Part targets: independent of source length (original novel). (words, chapters) = (chapters*4800, chapters)
+PARTS = {k: (n * 4800, n) for k, n in {1: 12, 2: 11, 3: 13, 4: 12, 5: 17, 6: 12, 7: 12, 8: 15, 9: 21, 10: 20, 11: 6}.items()}
 BANDS = {"avg_sentence": (11, 15.5), "dialogue_share": (0.13, 0.33), "avg_paragraph": (30, 50)}
 CRUTCH = ["suddenly", "very", "really", "just", "couldn't help but", "didn't know he was holding",
           "didn't know she was holding"]
