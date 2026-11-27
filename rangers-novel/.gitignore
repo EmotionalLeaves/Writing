@@ -1,0 +1,4 @@
+originals/
+source/
+*.tmp
+__pycache__/
